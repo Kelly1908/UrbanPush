@@ -1,0 +1,93 @@
+/* --- BASKET PAGE SPECIFIC STYLES --- */
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #1a1a1a; /* Darker box for the items */
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+h2 {
+    border-bottom: 2px solid var(--neon-lime);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* Individual Item Row */
+.checkout-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-left: 5px solid var(--rose-gold); /* Keeps your theme color */
+    border-radius: 4px;
+}
+
+.item-info h4 {
+    color: var(--neon-lime);
+    font-size: 1.2rem;
+}
+
+.item-price {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Remove Button */
+.remove-btn {
+    background: #ff4444;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.remove-btn:hover {
+    background: #b30000;
+}
+
+/* Order Summary Box */
+.summary-box {
+    margin-top: 30px;
+    padding: 20px;
+    background: #111;
+    border: 1px dashed #444;
+    text-align: right;
+}
+
+.summary-box p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+.summary-box h3 {
+    font-size: 1.5rem;
+    color: var(--neon-lime);
+    margin-top: 10px;
+}
+
+/* Checkout Button */
+.skate-btn {
+    background: var(--neon-lime);
+    color: black;
+    padding: 15px 30px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
+    font-size: 1.1rem;
+}
+
+.skate-btn:hover {
+    background: white;
+    transform: scale(1.02);
+}

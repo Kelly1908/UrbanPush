@@ -1,0 +1,70 @@
+/* --- CONTACT & COMMUNITY STYLES --- */
+
+.contact-container {
+    max-width: 600px;
+    margin: 50px auto;
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #333;
+}
+
+.contact-container h2 {
+    color: #CCFF00;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+/* Form Grouping */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    color: #eee;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* Inputs & Textarea */
+.form-group input, 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: #000;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 4px;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+/* The "Glow" effect for Distinction marks */
+.form-group input:focus, 
+.form-group textarea:focus {
+    outline: none;
+    border-color: #CCFF00;
+    box-shadow: 0 0 8px rgba(204, 255, 0, 0.2);
+}
+
+/* Submit Button */
+.submit-btn {
+    background: #CCFF00;
+    color: #000;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #fff;
+    transform: scale(1.02);
+}

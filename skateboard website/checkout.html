@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout | Simon Palowski</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="checkout.css"> </head>
+<body>
+    
+    <a href="basket.html" style="color: #CCFF00; text-decoration: none; font-size: 0.9rem;">← Back to Basket</a>
+<main class="checkout-wrapper">
+    <div class="checkout-form">
+        <h2>Shipping & Payment</h2>
+        <form id="finalOrderForm" onsubmit="confirmOrder(event)">
+            <div class="form-row">
+                <label>Full Name</label>
+                <input type="text" required placeholder="Simon Palowski">
+            </div>
+            <div class="form-row">
+                <label>Shipping Address</label>
+                <input type="text" required placeholder="123 Skate Park Way">
+            </div>
+            <div class="form-row">
+                <label>Payment Method</label>
+                <select>
+                    <option>Visa / Mastercard</option>
+                    <option>PayPal</option>
+                    <option>Apple Pay</option>
+                </select>
+            </div>
+            <button type="submit" class="submit-btn">Complete Purchase</button>
+        </form>
+    </div>
+<div class="order-summary-box">
+    <h3>Order Summary</h3>
+    <div id="checkout-summary-items"></div> 
+    
+    <div class="total-line">
+        <span>Total</span>
+        <span id="checkout-final-total">£0.00</span>
+    </div>
+</div>
+</main>
+
+<footer>
+    <div class="social-icons">
+        <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+        </a>
+        <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2C5.12 19.5 12 19.5 12 19.5s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33zM9.75 15.02V8.48l5.75 3.27-5.75 3.27z"></path></svg>
+        </a>
+    </div>
+    <p>&copy; <span id="year"></span> Simon Palowski Skate Academy</p>
+</footer>
+
+    <script src="script.js"></script>
+    <script>
+        function confirmOrder(event) {
+            event.preventDefault();
+            alert("Order Placed! Check your email for shipping updates from Simon.");
+            localStorage.removeItem('skateBasket');
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+</html>
